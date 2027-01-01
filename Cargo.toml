@@ -9,7 +9,7 @@ include = ["src/", "Cargo.toml", "LICENSE", "README.md"]
 [dependencies]
 clap = { version = "4.3.23", features = ["derive"] }
 dirs = "7.0.0"
-walkdir = "2.3.3"
+walkdir = "3.1.1"
 windows = { version = "0.101.0", features = [
     "Win32_System_SystemInformation",
     "Win32_Foundation",
